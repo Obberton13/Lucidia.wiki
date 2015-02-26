@@ -1,1 +1,2 @@
-Welcome to the Lucidia wiki!
+# Welcome to the Lucidia wiki!
+This is where questions can be asked, but IDK how many people know about it. Just me, as far as I know. Let me know if you read this at [rdyoung@iastate.edu](mailto:rdyoung@iastate.edu).
