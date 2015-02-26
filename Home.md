@@ -1,2 +1,2 @@
 # Welcome to the Lucidia wiki!
-This is where questions can be asked, but IDK how many people know about it. Just me, as far as I know. Let me know if you read this at [rdyoung@iastate.edu](mailto:rdyoung@iastate.edu).
+This is where questions can be asked, but IDK how many people know about it. Just me, as far as I know. Let me know if you read this at [rdyoung@iastate.edu](mailto:rdyoung@iastate.edu). Please include "Lucidia" in the subject line so he knows which project he is getting emails from.
